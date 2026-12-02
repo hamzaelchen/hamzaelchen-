@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/banner.png" alt="Hamza El Alami - Future Cybersecurity Engineer" width="100%"/>
+<img src="banner.svg" alt="Hamza El Alami - Future Cybersecurity Engineer" width="100%"/>
 
 <h2>Hi 👋, I'm Hamza El Alami</h2>
 
